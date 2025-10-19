@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  background-color: #f0f8ff;
+  font-family: "Arial", sans-serif;
+}
+
+#game-area {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: 20px auto;
+  border: 2px solid #333;
+  background-color: #fff;
+}
+
+.ball {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #2ecc71;
+  position: absolute;
+  cursor: pointer;
+}
